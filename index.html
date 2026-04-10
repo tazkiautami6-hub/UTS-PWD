@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Klinik Sehat</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Klinik Sehat</h1>
+      <nav>
+        <a href="#home">Home</a>
+        <a href="#layanan">Layanan</a>
+        <a href="#registrasi">Registrasi</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="home">
+        <h2>Selamat Datang</h2>
+        <p>Selamat datang di Klinik Sehat.</p>
+      </section>
+
+      <section id="layanan">
+        <h2>Layanan</h2>
+        <div class="container">
+          <div class="card">Pelayanan Umum</div>
+          <div class="card">Konsultasi Dokter</div>
+          <div class="card">Apotek</div>
+        </div>
+      </section>
+
+      <section id="registrasi">
+        <h2>Registrasi</h2>
+        <form id="form">
+          <input type="text" id="nama" placeholder="Nama" />
+
+          <input type="email" id="email" placeholder="Email" />
+
+          <input type="password" id="password" placeholder="Password" />
+
+          <input type="number" id="usia" placeholder="Usia" />
+
+          <label>Jenis Kelamin:</label>
+
+          <div class="radio-group">
+            <label>
+              <input type="radio" name="jk" value="Laki-laki" />
+              Laki-laki
+            </label>
+
+            <label>
+              <input type="radio" name="jk" value="Perempuan" />
+              Perempuan
+            </label>
+          </div>
+
+          <select id="layananSelect">
+            <option value="">Pilih Layanan</option>
+            <option>Pelayanan Umum</option>
+            <option>Konsultasi dokter</option>
+            <option>Apotek</option>
+          </select>
+
+          <button type="submit">Daftar</button>
+        </form>
+      </section>
+    </main>
+
+    <section>
+          <h2>Daftar Pasien</h2>
+          <ul id="listPasien"></ul>
+        </section>
+
+        <ul id="listPasien"></ul>
+      </section>
+    </main>
+
+    <footer>
+      <p>© 2026 Klinik Sehat</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
